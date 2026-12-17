@@ -1,6 +1,6 @@
 cask "skygate" do
-  version "0.1.0"
-  sha256 "a89f07907af6b241e2e5ca28c0c5e976bc29a8824dc7539006fd44228fc01098"
+  version "0.2.0"
+  sha256 "1667c344574fb7a9780b606b6a4884c054e684c036db78f2983afef402f3866d"
 
   url "https://github.com/initiator1/skygate/releases/download/v#{version}/Skygate-#{version}.dmg"
   name "Skygate"
